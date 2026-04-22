@@ -1,0 +1,184 @@
+.page {
+  min-height: 100vh;
+  padding: 20px;
+  background: white;
+}
+
+.page_shell {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.page_intro {
+  margin-bottom: 16px;
+}
+
+.page_title {
+  margin: 0 0 8px;
+  font-size: 28px;
+  color: black;
+}
+
+.page_text {
+  margin: 0;
+  color: black;
+}
+
+.page_content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.register_form,
+.result_card {
+  border: 1px solid black;
+  background: white;
+}
+
+.register_form {
+  padding: 16px;
+}
+
+.register_header {
+  margin-bottom: 12px;
+}
+
+.register_heading,
+.result_title {
+  margin: 0 0 8px;
+  color: black;
+}
+
+.register_text,
+.result_text,
+.result_empty {
+  margin: 0;
+  color: black;
+}
+
+.register_grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.register_field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.register_label {
+  color: black;
+}
+
+.register_input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid black;
+  background: white;
+  color: black;
+  outline: none;
+}
+
+.register_input::placeholder {
+  color: black;
+  opacity: 0.65;
+}
+
+.register_input:focus {
+  border-width: 2px;
+}
+
+.register_input_error {
+  border-color: black;
+}
+
+.register_error {
+  min-height: 20px;
+  margin: 0;
+  color: black;
+}
+
+.register_actions {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.register_note {
+  margin: 0;
+  color: black;
+}
+
+.register_button {
+  padding: 8px 14px;
+  border: 1px solid black;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.result_card {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.result_status {
+  display: inline-flex;
+  width: max-content;
+  padding: 4px 8px;
+  border: 1px solid black;
+  color: black;
+}
+
+.result_status_wait {
+  border-color: black;
+  color: black;
+}
+
+.result_list {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.result_row {
+  display: grid;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid black;
+}
+
+.result_row dt,
+.result_row dd {
+  margin: 0;
+}
+
+.result_label {
+  color: black;
+}
+
+.result_value {
+  color: black;
+  word-break: break-word;
+}
+
+.Toastify__toast-container {
+  width: min(360px, calc(100vw - 32px));
+}
+
+.Toastify__toast {
+  background: white;
+  color: black;
+  border: 1px solid black;
+}
+
+.Toastify__progress-bar {
+  background: black;
+}
